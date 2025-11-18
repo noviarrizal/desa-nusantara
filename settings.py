@@ -1,0 +1,2 @@
+TILE_SIZE = 64
+FPS = 60
